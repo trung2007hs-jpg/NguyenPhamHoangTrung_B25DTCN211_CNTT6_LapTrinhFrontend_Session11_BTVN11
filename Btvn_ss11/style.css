@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: #fff8f0;
+}
+
+header {
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    
+}
+
+.header {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+.header p {
+    color: #E76F51;
+    font-size: 35.2px;
+
+}
+
+.header nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+.header button {
+    padding: 20px 30px;
+    background-color: #E76F51;
+    color: white;
+    border: none;
+    border-radius: 50px;
+}
+
+
+.gioithieu {
+    background-image: url(anh1.png);
+    height: 960px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.thongtin {
+    color: white;
+    width: 621.89px;
+    text-align: center;
+    z-index: 2;
+}
+
+.thongtin h1 {
+    font-size: 64px;
+}
+
+.thongtin p {
+    font-size: 22.4px;
+}
+
+.thongtin button {
+    padding: 20px 30px;
+    background-color: #E76F51;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 20.8px;
+}
+
+.card {
+    width: 1200px;
+    height: 682.91px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 48px;
+    color: #E76F51;
+    margin: 10px 0 50px ;
+
+}
+
+.card-food {
+    display: flex;
+    justify-content: center;
+}
+
+.card-card {
+    width: 320px;
+    border-radius: 20px;
+    background-color: white;
+    margin: 15px;
+}
+
+.card-card img {
+    width: 100%;
+    height: 220px;
+    border-radius: 20px 20px 0 0 ;
+}
+
+.card-card h3 {
+    margin: 20px;
+    font-size: 25.6px;
+}
+
+.card-card p {
+    padding: 0 20px 20px 20px;
+}
+
+.price {
+    font-size: 24px;
+    color: #E76F51;
+    font-weight: bold;
+}
+
+
+
+.card2 {
+    width: 1200px;
+    height: 501.22px;
+    margin: 0 auto;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-menu {
+    box-sizing: border-box;
+    width: 280px;
+    height: 68.14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.price2 {
+    color: #E76F51;
+}
+
+footer {
+    box-sizing: border-box;
+    height: 354.22px;
+    background-color: #3C2F2F;
+    color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+.card3 {
+    width: 1200px;
+    display: flex;    
+    flex-direction: column;
+    align-items: center;
+}
+
+.end {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+
+.end h3 {
+    font-size: 24px;
+    color: #E76F51;
+    padding-bottom: 30px;
+}
+
+.end p {
+    line-height: 1.5;
+}
+
+.foot {
+    width: 1120px;
+    display: flex;
+    justify-content: center;
+}
+
+hr {
+    width:90%;
+}
+
+.foot p {
+    text-align: center;
+    padding-top: 50px;
+}
